@@ -13,7 +13,13 @@ async function bootstrap(): Promise<void> {
     }),
   );
 
-  await app.listen(3000);
+  app.enableCors({
+    origin: true,
+    credentials: true,
+  });
+
+  const port = Number(process.env.APP_PORT) || 3000;
+  await app.listen(port);
 }
 
 bootstrap();
