@@ -3,9 +3,9 @@ import { AppController } from '@/controllers/app.controller';
 import { AppService } from '@/services/app.service';
 import { RedisModule } from '@/modules/redis.module';
 import { ConfigModule } from '@nestjs/config';
-import { ContactModule } from '@/modules/contact.module';
 import { HelperModule } from '@/modules/helper.module';
 import { DbModule } from './database.module';
+import { UserModule } from './user.module';
 
 @Module({
   imports: [
@@ -16,7 +16,7 @@ import { DbModule } from './database.module';
     DbModule,
     HelperModule,
     RedisModule,
-    ContactModule,
+    UserModule,
   ],
   controllers: [AppController],
   providers: [AppService],

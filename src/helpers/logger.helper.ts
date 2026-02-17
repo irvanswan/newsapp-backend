@@ -1,5 +1,6 @@
 import { Logger } from '@nestjs/common';
 
+// Logger library helper for tracking code
 export class LoggerHelper {
   private logger: Logger;
 
